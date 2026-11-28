@@ -12,25 +12,25 @@
       "layer": "intelligence",
       "tech": "LLM · RAG · vision · speech-to-text · forecasting",
       "repos": 16,
-      "commitsLastYear": 46
+      "commitsLastYear": 40
     },
     {
       "layer": "surface",
       "tech": "Next.js dashboards · React Native · SwiftUI · Flutter",
       "repos": 47,
-      "commitsLastYear": 2387
+      "commitsLastYear": 2371
     },
     {
       "layer": "core",
       "tech": "NestJS · MySQL · schedulers · payments · PMS",
       "repos": 10,
-      "commitsLastYear": 916
+      "commitsLastYear": 914
     },
     {
       "layer": "edge",
       "tech": "touch kiosks (Electron) · Android agents · RPA",
       "repos": 16,
-      "commitsLastYear": 1738
+      "commitsLastYear": 1718
     },
     {
       "layer": "silicon",
@@ -42,11 +42,11 @@
   "writing": [
     {
       "language": "TypeScript",
-      "sharePct": 55.2
+      "sharePct": 55.3
     },
     {
       "language": "JavaScript",
-      "sharePct": 35.7
+      "sharePct": 35.6
     },
     {
       "language": "Python",
@@ -54,7 +54,7 @@
     },
     {
       "language": "Kotlin",
-      "sharePct": 2
+      "sharePct": 1.9
     },
     {
       "language": "HTML",
@@ -66,9 +66,9 @@
     }
   ],
   "activity": {
-    "commitsLastYear": 5092,
+    "commitsLastYear": 5048,
     "commitsAllTime": 7713,
-    "activeDaysLastYear": 329,
+    "activeDaysLastYear": 324,
     "currentStreakDays": 29,
     "repositories": {
       "total": 97,
@@ -159,5 +159,5 @@
       "event": "init: hello, world"
     }
   ],
-  "updatedAt": "2026-11-27T23:26:14.187Z"
+  "updatedAt": "2026-11-28T22:08:31.958Z"
 }
