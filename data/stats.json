@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:09:37.766Z",
+  "generatedAt": "2026-12-01T05:46:44.556Z",
   "mode": "full",
   "user": {
     "login": "yeonsooooooo",
@@ -10,23 +10,23 @@
     "followers": 5,
     "following": 7
   },
-  "publicContributions": 6045,
+  "publicContributions": 6047,
   "repos": {
     "total": 97,
     "public": 22,
     "private": 75,
     "archived": 0,
-    "pushedWeek": 20,
+    "pushedWeek": 17,
     "pushedMonth": 26,
     "createdThisYear": 41,
     "stars": 0
   },
   "commits": {
-    "year": 5048,
-    "allTime": 7713,
-    "activeDays": 324,
+    "year": 5050,
+    "allTime": 7715,
+    "activeDays": 325,
     "longestStreak": 88,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "busiest": {
       "date": "2026-11-27",
       "count": 413
@@ -51,9 +51,9 @@
       345,
       422,
       447,
-      396,
+      397,
       399,
-      297,
+      298,
       239,
       217,
       254,
@@ -61,7 +61,7 @@
     ],
     "weekdays": [
       759,
-      652,
+      654,
       552,
       473,
       457,
@@ -436,6 +436,7 @@
         413,
         292,
         0,
+        2,
         0
       ]
     }
@@ -451,14 +452,14 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 107563328,
+      "bytes": 107740006,
       "repos": 43,
       "pct": 39.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 44050856,
+      "bytes": 44137281,
       "repos": 61,
       "pct": 16
     },
@@ -479,7 +480,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 1146262,
+      "bytes": 1147433,
       "repos": 47,
       "pct": 0.4
     },
@@ -649,7 +650,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 55.3
+      "pct": 55.2
     },
     {
       "name": "JavaScript",
@@ -761,7 +762,7 @@
     "core": {
       "repos": 10,
       "active": 6,
-      "commits": 914
+      "commits": 916
     },
     "surface": {
       "repos": 47,
@@ -776,43 +777,47 @@
   },
   "windows": [
     {
-      "pushedDays": 1413,
+      "pushedDays": 1414,
       "layer": "other"
     },
     {
-      "pushedDays": 1325,
+      "pushedDays": 1326,
       "layer": "surface"
     },
     {
-      "pushedDays": 1307,
+      "pushedDays": 1308,
       "layer": "other"
     },
     {
-      "pushedDays": 1305,
+      "pushedDays": 1306,
       "layer": "other"
     },
     {
-      "pushedDays": 1269,
+      "pushedDays": 1270,
       "layer": "intelligence"
-    },
-    {
-      "pushedDays": 1231,
-      "layer": "silicon"
-    },
-    {
-      "pushedDays": 1274,
-      "layer": "intelligence"
-    },
-    {
-      "pushedDays": 1266,
-      "layer": "silicon"
     },
     {
       "pushedDays": 1232,
+      "layer": "silicon"
+    },
+    {
+      "pushedDays": 1276,
+      "layer": "intelligence"
+    },
+    {
+      "pushedDays": 1267,
+      "layer": "silicon"
+    },
+    {
+      "pushedDays": 1233,
       "layer": "surface"
     },
     {
-      "pushedDays": 1249,
+      "pushedDays": 1250,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 1248,
       "layer": "surface"
     },
     {
@@ -820,47 +825,43 @@
       "layer": "surface"
     },
     {
-      "pushedDays": 1246,
+      "pushedDays": 1238,
       "layer": "surface"
     },
     {
-      "pushedDays": 1237,
+      "pushedDays": 1115,
       "layer": "surface"
     },
     {
-      "pushedDays": 1114,
+      "pushedDays": 42,
       "layer": "surface"
     },
     {
-      "pushedDays": 41,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 1009,
+      "pushedDays": 1010,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 948,
+      "pushedDays": 949,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 855,
+      "pushedDays": 857,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 970,
+      "pushedDays": 971,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 955,
+      "pushedDays": 957,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 937,
+      "pushedDays": 938,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 826,
+      "pushedDays": 827,
       "layer": "intelligence"
     },
     {
@@ -868,283 +869,107 @@
       "layer": "edge"
     },
     {
-      "pushedDays": 910,
+      "pushedDays": 911,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 889,
+      "pushedDays": 890,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 738,
+      "pushedDays": 739,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 653,
+      "pushedDays": 654,
       "layer": "intelligence"
     },
     {
-      "pushedDays": 569,
+      "pushedDays": 570,
       "layer": "surface"
     },
     {
-      "pushedDays": 587,
+      "pushedDays": 588,
       "layer": "edge"
     },
     {
-      "pushedDays": 609,
+      "pushedDays": 610,
       "layer": "surface"
     },
     {
-      "pushedDays": 630,
+      "pushedDays": 631,
       "layer": "surface"
     },
     {
-      "pushedDays": 612,
+      "pushedDays": 613,
       "layer": "edge"
     },
     {
-      "pushedDays": 601,
+      "pushedDays": 603,
       "layer": "surface"
     },
     {
-      "pushedDays": 0,
+      "pushedDays": 1,
       "layer": "core"
     },
     {
-      "pushedDays": 209,
+      "pushedDays": 210,
       "layer": "surface"
+    },
+    {
+      "pushedDays": 1,
+      "layer": "edge"
     },
     {
       "pushedDays": 0,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 5,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 5,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 327,
       "layer": "edge"
     },
     {
       "pushedDays": 7,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 345,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 276,
       "layer": "surface"
     },
     {
-      "pushedDays": 500,
+      "pushedDays": 328,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 9,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 346,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 278,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 502,
       "layer": "core"
     },
     {
-      "pushedDays": 500,
+      "pushedDays": 501,
       "layer": "silicon"
     },
     {
-      "pushedDays": 191,
+      "pushedDays": 192,
       "layer": "silicon"
     },
     {
-      "pushedDays": 463,
+      "pushedDays": 465,
       "layer": "surface"
     },
     {
-      "pushedDays": 466,
+      "pushedDays": 468,
       "layer": "surface"
     },
     {
-      "pushedDays": 223,
+      "pushedDays": 224,
       "layer": "surface"
     },
     {
-      "pushedDays": 217,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 4,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 0,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 2,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 276,
-      "layer": "intelligence"
-    },
-    {
-      "pushedDays": 356,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 67,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 348,
-      "layer": "silicon"
-    },
-    {
-      "pushedDays": 291,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 195,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 67,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 5,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 183,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 246,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 206,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 201,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 170,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 166,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 157,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 153,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 152,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 144,
-      "layer": "intelligence"
-    },
-    {
-      "pushedDays": 126,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 27,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 97,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 119,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 63,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 119,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 3,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 98,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 89,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 105,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 64,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 16,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 2,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 29,
-      "layer": "intelligence"
-    },
-    {
-      "pushedDays": 0,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 75,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 29,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 56,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 28,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 7,
-      "layer": "core"
-    },
-    {
-      "pushedDays": 4,
-      "layer": "edge"
-    },
-    {
-      "pushedDays": 24,
-      "layer": "surface"
-    },
-    {
-      "pushedDays": 7,
+      "pushedDays": 218,
       "layer": "surface"
     },
     {
@@ -1152,15 +977,191 @@
       "layer": "surface"
     },
     {
-      "pushedDays": 2,
+      "pushedDays": 1,
       "layer": "surface"
     },
     {
-      "pushedDays": 2,
+      "pushedDays": 4,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 277,
+      "layer": "intelligence"
+    },
+    {
+      "pushedDays": 357,
       "layer": "surface"
     },
     {
-      "pushedDays": 2,
+      "pushedDays": 68,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 349,
+      "layer": "silicon"
+    },
+    {
+      "pushedDays": 292,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 196,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 68,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 6,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 184,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 247,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 207,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 202,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 172,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 167,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 158,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 154,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 153,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 145,
+      "layer": "intelligence"
+    },
+    {
+      "pushedDays": 127,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 28,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 98,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 120,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 65,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 120,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 5,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 99,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 90,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 106,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 66,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 17,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 0,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 30,
+      "layer": "intelligence"
+    },
+    {
+      "pushedDays": 0,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 76,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 30,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 58,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 30,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 8,
+      "layer": "core"
+    },
+    {
+      "pushedDays": 6,
+      "layer": "edge"
+    },
+    {
+      "pushedDays": 25,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 8,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 7,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 4,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 3,
+      "layer": "surface"
+    },
+    {
+      "pushedDays": 3,
       "layer": "surface"
     }
   ],
@@ -1170,7 +1171,7 @@
       "description": "Data-driven GitHub profile with animated SVGs, commit Breakout, and GitHub Actions automation.",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-11-28T22:08:33Z"
+      "pushedAt": "2026-11-29T22:09:39Z"
     },
     {
       "name": "TMANNER-APP",

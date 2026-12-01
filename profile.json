@@ -24,7 +24,7 @@
       "layer": "core",
       "tech": "NestJS · MySQL · schedulers · payments · PMS",
       "repos": 10,
-      "commitsLastYear": 914
+      "commitsLastYear": 916
     },
     {
       "layer": "edge",
@@ -42,7 +42,7 @@
   "writing": [
     {
       "language": "TypeScript",
-      "sharePct": 55.3
+      "sharePct": 55.2
     },
     {
       "language": "JavaScript",
@@ -66,10 +66,10 @@
     }
   ],
   "activity": {
-    "commitsLastYear": 5048,
-    "commitsAllTime": 7713,
-    "activeDaysLastYear": 324,
-    "currentStreakDays": 0,
+    "commitsLastYear": 5050,
+    "commitsAllTime": 7715,
+    "activeDaysLastYear": 325,
+    "currentStreakDays": 1,
     "repositories": {
       "total": 97,
       "public": 22,
@@ -159,5 +159,5 @@
       "event": "init: hello, world"
     }
   ],
-  "updatedAt": "2026-11-29T22:09:37.766Z"
+  "updatedAt": "2026-12-01T05:46:44.556Z"
 }
