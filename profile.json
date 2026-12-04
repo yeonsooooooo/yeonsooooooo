@@ -17,20 +17,20 @@
     {
       "layer": "surface",
       "tech": "Next.js dashboards · React Native · SwiftUI · Flutter",
-      "repos": 47,
-      "commitsLastYear": 2394
+      "repos": 49,
+      "commitsLastYear": 2476
     },
     {
       "layer": "core",
       "tech": "NestJS · MySQL · schedulers · payments · PMS",
       "repos": 10,
-      "commitsLastYear": 923
+      "commitsLastYear": 947
     },
     {
       "layer": "edge",
       "tech": "touch kiosks (Electron) · Android agents · RPA",
       "repos": 16,
-      "commitsLastYear": 1718
+      "commitsLastYear": 1735
     },
     {
       "layer": "silicon",
@@ -42,15 +42,15 @@
   "writing": [
     {
       "language": "TypeScript",
-      "sharePct": 55.2
+      "sharePct": 55.5
     },
     {
       "language": "JavaScript",
-      "sharePct": 35.7
+      "sharePct": 35.4
     },
     {
       "language": "Python",
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "language": "Kotlin",
@@ -66,14 +66,14 @@
     }
   ],
   "activity": {
-    "commitsLastYear": 5080,
-    "commitsAllTime": 7745,
-    "activeDaysLastYear": 328,
-    "currentStreakDays": 4,
+    "commitsLastYear": 5203,
+    "commitsAllTime": 7868,
+    "activeDaysLastYear": 329,
+    "currentStreakDays": 5,
     "repositories": {
-      "total": 97,
+      "total": 99,
       "public": 22,
-      "private": 75
+      "private": 77
     },
     "note": "Counts include private repositories; names of private repositories are intentionally omitted."
   },
@@ -159,5 +159,5 @@
       "event": "init: hello, world"
     }
   ],
-  "updatedAt": "2026-12-03T17:16:54.336Z"
+  "updatedAt": "2026-12-04T22:29:39.810Z"
 }
