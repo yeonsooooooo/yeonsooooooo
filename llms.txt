@@ -2,7 +2,7 @@
 
 > I build the operating system for unmanned hotels — from PCB firmware to LLMs.
 
-Based in Seoul, KR. 5,433 commits in the last year across 100 repositories (78 private; the public contribution graph shows only 6594).
+Based in Seoul, KR. 5,479 commits in the last year across 100 repositories (78 private; the public contribution graph shows only 6667).
 
 ## Stack, top to bottom
 - intelligence: LLM · RAG · vision · speech-to-text · forecasting (17 repos)
@@ -12,8 +12,8 @@ Based in Seoul, KR. 5,433 commits in the last year across 100 repositories (78 p
 - silicon: 30-ch PCB firmware · RTSP / WebRTC camera relay (5 repos)
 
 ## Writing right now (share of this year's commits)
-- TypeScript: 56%
-- JavaScript: 34.3%
+- TypeScript: 56.1%
+- JavaScript: 34.2%
 - Python: 2.9%
 - Kotlin: 1.8%
 - HTML: 1.3%
