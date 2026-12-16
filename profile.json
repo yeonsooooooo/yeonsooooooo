@@ -24,13 +24,13 @@
       "layer": "core",
       "tech": "NestJS · MySQL · schedulers · payments · PMS",
       "repos": 10,
-      "commitsLastYear": 1140
+      "commitsLastYear": 1169
     },
     {
       "layer": "edge",
       "tech": "touch kiosks (Electron) · Android agents · RPA",
       "repos": 16,
-      "commitsLastYear": 1919
+      "commitsLastYear": 1943
     },
     {
       "layer": "silicon",
@@ -42,11 +42,11 @@
   "writing": [
     {
       "language": "TypeScript",
-      "sharePct": 55.8
+      "sharePct": 56.1
     },
     {
       "language": "JavaScript",
-      "sharePct": 34.4
+      "sharePct": 34.2
     },
     {
       "language": "Python",
@@ -66,8 +66,8 @@
     }
   ],
   "activity": {
-    "commitsLastYear": 5926,
-    "commitsAllTime": 8678,
+    "commitsLastYear": 5979,
+    "commitsAllTime": 8731,
     "activeDaysLastYear": 328,
     "currentStreakDays": 17,
     "repositories": {
@@ -159,5 +159,5 @@
       "event": "init: hello, world"
     }
   ],
-  "updatedAt": "2026-12-16T07:22:58.297Z"
+  "updatedAt": "2026-12-16T22:37:59.321Z"
 }
